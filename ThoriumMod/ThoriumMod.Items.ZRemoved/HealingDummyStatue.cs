@@ -1,0 +1,21 @@
+using Terraria;
+using Terraria.ModLoader;
+using ThoriumMod.Tiles;
+
+namespace ThoriumMod.Items.ZRemoved;
+
+public class HealingDummyStatue : ModItem
+{
+	public override void SetStaticDefaults()
+	{
+		((ModItem)this).Item.ResearchUnlockCount = 0;
+	}
+
+	public override void SetDefaults()
+	{
+		((ModItem)this).Item.DefaultToPlaceableTile(ModContent.TileType<Statues>(), 5);
+		((Entity)((ModItem)this).Item).width = 20;
+		((Entity)((ModItem)this).Item).height = 20;
+		((ModItem)this).Item.rare = -1;
+	}
+}

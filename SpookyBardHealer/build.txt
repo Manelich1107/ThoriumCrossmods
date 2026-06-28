@@ -1,0 +1,5 @@
+displayName = Unofficial Spooky Bard, Thrower and Healer
+author = n0t_UN_owen, EduaRRdo
+version = 0.6
+modReferences = ThoriumMod, Spooky
+sortAfter = ThoriumMod, Spooky

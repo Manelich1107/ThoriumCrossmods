@@ -1,0 +1,4 @@
+v{ModVersion} has been published to {tMLBuildPurpose} tML v{tMLVersion}.
+Learn more at the [url={ModHomepage}]homepage[/url]
+
+See the Thorium Mod Wiki for full details: https://thoriummod.wiki.gg/wiki/{ModVersion}

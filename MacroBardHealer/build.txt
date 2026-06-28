@@ -1,0 +1,5 @@
+displayName = Unofficial Macrocosm Bard, Thrower and Healer
+author = n0t_UN_owen
+version = 0.2.1
+modReferences = ThoriumMod, Macrocosm
+sortAfter = ThoriumMod, Macrocosm

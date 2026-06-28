@@ -1,0 +1,6 @@
+displayName = Unofficial SOTS Bard, Thrower and Healer
+author = n0t_UN_owen
+version = 0.3.1
+modReferences = ThoriumMod, SOTS
+weakReferences = FargowiltasSouls, ThoriumRework
+sortAfter = ThoriumMod, SOTS, FargowiltasSouls, ThoriumRework, SpiritBardHealer

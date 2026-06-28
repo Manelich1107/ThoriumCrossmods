@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ThoriumMod</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="tModLoader" />
+    <Reference Include="FNA" />
+    <Reference Include="Newtonsoft.Json" />
+    <Reference Include="TerrariaHooks" />
+    <Reference Include="MonoMod.RuntimeDetour" />
+    <Reference Include="ReLogic" />
+    <Reference Include="log4net" />
+  </ItemGroup>
+</Project>

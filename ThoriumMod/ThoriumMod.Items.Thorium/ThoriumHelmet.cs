@@ -1,0 +1,65 @@
+using System;
+using Terraria;
+using Terraria.Localization;
+using Terraria.ModLoader;
+using ThoriumMod.Tiles;
+
+namespace ThoriumMod.Items.Thorium;
+
+[AutoloadEquip(/*Could not decode attribute arguments.*/)]
+public class ThoriumHelmet : ModItem
+{
+	private static readonly int CritChance = 2;
+
+	public static readonly int SetDamage = 10;
+
+	public override LocalizedText Tooltip => ((ModItem)this).Tooltip.WithFormatArgs(new object[1] { CritChance });
+
+	public static LocalizedText SetBonusText { get; private set; }
+
+	public override void SetStaticDefaults()
+	{
+		SetBonusText = ILocalizedModTypeExtensions.GetLocalization((ILocalizedModType)(object)this, "SetBonus", (Func<string>)null);
+	}
+
+	public override void SetDefaults()
+	{
+		((Entity)((ModItem)this).Item).width = 18;
+		((Entity)((ModItem)this).Item).height = 18;
+		((ModItem)this).Item.value = Item.sellPrice(0, 0, 40, 0);
+		((ModItem)this).Item.rare = 1;
+		((ModItem)this).Item.defense = 4;
+	}
+
+	public override void UpdateEquip(Player player)
+	{
+		player.GetCritChance(DamageClass.Generic) += CritChance;
+	}
+
+	public override bool IsArmorSet(Item head, Item body, Item legs)
+	{
+		if (body.type == ModContent.ItemType<ThoriumMail>())
+		{
+			return legs.type == ModContent.ItemType<ThoriumGreaves>();
+		}
+		return false;
+	}
+
+	public override void UpdateArmorSet(Player player)
+	{
+		//IL_002f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0040: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0045: Unknown result type (might be due to invalid IL or missing references)
+		player.setBonus = SetBonusText.Format(new object[1] { SetDamage });
+		ref StatModifier damage = ref player.GetDamage(DamageClass.Generic);
+		damage += (float)SetDamage / 100f;
+	}
+
+	public override void AddRecipes()
+	{
+		Recipe obj = ((ModItem)this).CreateRecipe(1);
+		obj.AddIngredient(ModContent.ItemType<ThoriumBar>(), 10);
+		obj.AddTile(ModContent.TileType<global::ThoriumMod.Tiles.ThoriumAnvil>());
+		obj.Register();
+	}
+}

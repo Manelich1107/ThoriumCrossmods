@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ThoriumRework</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="tModLoader" />
+    <Reference Include="FNA" />
+    <Reference Include="ThoriumMod" />
+    <Reference Include="TerrariaHooks" />
+    <Reference Include="ReLogic" />
+    <Reference Include="FargowiltasSouls" />
+    <Reference Include="CalamityMod" />
+  </ItemGroup>
+</Project>

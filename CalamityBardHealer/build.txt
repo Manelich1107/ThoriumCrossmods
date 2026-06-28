@@ -1,0 +1,6 @@
+displayName = Unofficial Calamity Bard & Healer
+author = n0t_UN_Owen
+version = 0.13.5
+modReferences = ThoriumMod, CalamityMod
+weakReferences = CatalystMod, CalamityEntropy
+sortAfter = ThoriumMod, CalamityMod, CatalystMod, CalamityEntropy, FargowiltasCrossmod

@@ -1,0 +1,70 @@
+using Microsoft.Xna.Framework;
+using Terraria;
+using Terraria.Audio;
+using Terraria.ID;
+using Terraria.ModLoader;
+
+namespace ThoriumMod.Projectiles;
+
+public class QuakeGauntletPro5 : ModProjectile
+{
+	public override void SetStaticDefaults()
+	{
+		Main.projFrames[((ModProjectile)this).Projectile.type] = 5;
+	}
+
+	public override void SetDefaults()
+	{
+		((Entity)((ModProjectile)this).Projectile).width = 52;
+		((Entity)((ModProjectile)this).Projectile).height = 52;
+		((ModProjectile)this).Projectile.alpha = 255;
+		((ModProjectile)this).Projectile.aiStyle = -1;
+		((ModProjectile)this).Projectile.DamageType = DamageClass.Melee;
+		((ModProjectile)this).Projectile.penetrate = -1;
+		((ModProjectile)this).Projectile.timeLeft = 30;
+		((ModProjectile)this).Projectile.tileCollide = false;
+	}
+
+	public override Color? GetAlpha(Color lightColor)
+	{
+		//IL_0010: Unknown result type (might be due to invalid IL or missing references)
+		//IL_001a: Unknown result type (might be due to invalid IL or missing references)
+		return new Color(255, 255, 255, 0) * 0.85f;
+	}
+
+	public override void AI()
+	{
+		//IL_0026: Unknown result type (might be due to invalid IL or missing references)
+		//IL_002b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0033: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0038: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0041: Unknown result type (might be due to invalid IL or missing references)
+		//IL_004c: Unknown result type (might be due to invalid IL or missing references)
+		if (((ModProjectile)this).Projectile.localAI[0] == 0f)
+		{
+			((ModProjectile)this).Projectile.localAI[0] = 1f;
+			SoundStyle val = SoundID.DD2_ExplosiveTrapExplode;
+			val = ((SoundStyle)(ref val)).WithVolumeScale(0.5f);
+			SoundEngine.PlaySound(ref val, (Vector2?)((Entity)((ModProjectile)this).Projectile).Center, (SoundUpdateCallback)null);
+			Projectile projectile = ((ModProjectile)this).Projectile;
+			projectile.rotation += (Utils.NextFloat(Main.rand) - 0.5f) * 2f;
+		}
+	}
+
+	public override void PostAI()
+	{
+		Projectile projectile = ((ModProjectile)this).Projectile;
+		projectile.frameCounter++;
+		if (((ModProjectile)this).Projectile.frameCounter > 3)
+		{
+			Projectile projectile2 = ((ModProjectile)this).Projectile;
+			projectile2.frame++;
+			((ModProjectile)this).Projectile.frameCounter = 0;
+		}
+		if (((ModProjectile)this).Projectile.frame >= Main.projFrames[((ModProjectile)this).Projectile.type])
+		{
+			((ModProjectile)this).Projectile.frame = 0;
+			((ModProjectile)this).Projectile.Kill();
+		}
+	}
+}

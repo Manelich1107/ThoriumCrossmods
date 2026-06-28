@@ -1,0 +1,13 @@
+A mod that adds Thorium class content to Macrocosm mod
+
+So far, this adds 3 new ores and their corresponding armor sets and as well as 2 weapons each ore, for each Thorium class.
+
+-Asclepite (Healer) which is blue in color
+-Apollium (Bard) which is light green in color
+-Typhium (Thrower) which is dark red in color
+
+Note: Crater Demon drops are not added yet, I will in the next patch
+
+All are found on the Moon
+
+If you're interested, I have made one of these for Calamity, Spirit Classic, Redemption, Spooky and Secrets of the Shadows

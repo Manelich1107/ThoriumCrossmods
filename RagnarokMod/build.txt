@@ -1,0 +1,7 @@
+displayName = Ragnarok Mod
+author = CrafterDaemon & The Ragnarok Team
+version = 1.6.0.5
+homepage = https://discord.com/invite/UBAQwtKCbf
+modReferences = ThoriumMod, CalamityMod
+includeSource = true
+sortAfter = ThoriumMod, CalamityMod

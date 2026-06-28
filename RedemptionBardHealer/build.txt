@@ -1,0 +1,5 @@
+displayName = Unofficial Redemption Bard, Thrower & Healer
+author = n0t_UN_owen
+version = 0.3.4
+modReferences = ThoriumMod, Redemption
+sortAfter = ThoriumMod, Redemption

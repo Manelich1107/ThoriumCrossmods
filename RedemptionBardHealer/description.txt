@@ -1,0 +1,20 @@
+A mod that adds bard, thrower and healer content for Mod of Redemption
+Will add ritualist class content for Thorium once its finished
+
+Main features:
+-A lot of bard, thrower, and radiant weapons all throughout progression, with some bad route and good route exclusives
+-Some healing spells as well
+-Hardlight helmets for all three Thorium classes
+-The heavy scythe variant since people liked them
+-Registers a lot of Thorium's weapons and enemies to Redemption's elemental damage system (Note, there is a small side side effect where it also registers other mod's content to the elemental damage system that isn't registered yet)
+-Registers a lot of Redemption's debuffs to the list of cureable effects for healer class
+-Energy weapons are now buffed by bard empowerments
+-Ritualist class now works with bard empowerments
+-Elemental damage and resistance now works with bard empowerments
+-Converts the Synthesizer weapon into a bard weapon
+
+Note: This needs both Thorium and Redemption to work!
+I made one of these for Calamity, Spirit Classic, Secrets of the Shadows, Spooky and Macrocosm
+
+Side notes:
+-Reality Slasher scythe deals less damage against a lot of endgame Redemption bosses

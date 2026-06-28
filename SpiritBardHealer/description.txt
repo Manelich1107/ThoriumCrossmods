@@ -1,0 +1,10 @@
+Adds Thorium classes content to Spirit mod and as well as add Spirit mod subclasses to Thorium (e.g. clubs for melee, tasers for summoner)
+
+Spirit mod debuffs are registered to Thorium's list of debuffs for the sake of healer class and DoT accessories.
+
+This mod also allows cross-mod item conversions between the two. For example, dreamstride essences can be turned into unholy shards, living leaves can be combined with star powder to make enchanted leaves in a living loom, etc.
+
+This mod also modify certain items from Spirit and make them work with Thorium's classes. For example, the Cursed Ukulele and Electric Guitar are now bard accessories.
+Furthermore, this mod changes armor sets from both mods that are too similar to make them different. For example, both mods add a granite set. This mod changes the Thorium one to be an upgrade to the Spirit one (due to it being obtained much later) by implementing its set bonus and armor stats. If not, they are given different functionalities like how frigid armor is now a healer set.
+
+If you're interested, I made one for Redemption, Calamity, Spooky and Secret of the Shadows mods.

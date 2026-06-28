@@ -1,0 +1,16 @@
+Ragnarok. A great calamity in norse mythology, Is now a mod that intends to allow Thorium and Calamity to be used together with minimal issues. 
+Adds more content for Thorium classes, Merges Thrower + Rogue, and creates a more coherent experience throughout all stages of the game.
+
+[hr][/hr]
+[h1][b]Links[/b][/h1]
+
+[url=https://discord.com/invite/UBAQwtKCbf] Ragnarok Discord [/url]
+
+
+[url=https://ragnarokmod.wiki.gg] The Official Ragnarok Mod Wiki [/url]
+
+
+[url=https://www.patreon.com/devteamragnarok/membership] Patreon [/url]
+
+
+[url=https://github.com/CrafterDaemon/RagnarokMod] Github [/url]

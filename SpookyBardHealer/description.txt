@@ -1,0 +1,17 @@
+Adds Thorium class content to Spooky Mod
+
+Such include:
+-Boss drops from Spooky mod bosses
+-Variants of existing Thorium weapons made from Spooky mod's materials
+-Sentient heart weapons
+-Two new Sentient Heart helmets that buff Thorium's classes
+-Thorium slingshots
+-A new armor set
+-Some new accessories
+
+All sprites and mod icons you see are from EduaRRdo who voluntarily cooked em up and just send them to me without me asking. Special thanks to EduaRRdo for these glorius sprites making this process easier. Though, some sprites were edited by me (to allow certain animations normally not possible with pixel art animation)
+
+Other credits:
+-Arctic Diving Hat
+
+If you are interested, I made one of these for Calamity, Redemption, Spirit and Secret of the Shadows mods.

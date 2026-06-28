@@ -1,0 +1,45 @@
+[img]https://i.imgur.com/KRBo4dm.png[/img]
+
+Welcome to the Thorium Mod! The [b]Thorium Mod[/b] is a "Vanilla+" content pack that adds a massive variety of new items, weapons, armors, NPCs, bosses, and even 3 new classes into the vast world of Terraria!
+
+With magnificent sprites from BrutalLama, AdipemDragon, Barometz, BluNinja, and many others, as well as crisp code from direwolf420 and DarkLight, we hope everyone enjoys the Thorium Mod as much as—if not more than—the base game!
+
+[h1]Current Version: {ModVersion}[/h1]
+[list]
+  [*] Port to 1.4.4 versions of Terraria + tModLoader!
+  [*] Additions and changes to the mod in the scope of the Labor of Love update!
+  [*] Many item changes, balancing, and bug fixes!
+[/list]
+
+ℹ️ [b]Make sure you're on the [i]stable[/i] version of 1.4.4 or on the [i]1.4.3-legacy[/i] version. It won't work on the [i]preview[/i] version![/b]
+
+ℹ️ [b]Having issues installing Thorium, or encountering bugs when playing? Be sure to read the [url=https://steamcommunity.com/workshop/filedetails/discussion/2909886416/3722820527896885218/]Technical FAQ & Known Issues thread[/url]![/b]
+
+[img]https://i.imgur.com/6aABPKy.png[/img] [i]Full changelog: [url=https://thoriummod.wiki.gg/wiki/{ModVersion}]https://thoriummod.wiki.gg/wiki/{ModVersion}[/url][/i]
+
+[img]https://i.imgur.com/sW9FNjf.png[/img]
+[list]
+  [*] [b]2,700+[/b] new items
+  [*] [b]3 new classes[/b]: the [b]Thrower[/b], [b]Healer[/b], and [b]Bard[/b]
+  [*] [b]2 new biomes[/b]: the [b]Aquatic Depths[/b], and [b]natural Graveyard[/b]
+  [*] [b]11[/b] new bosses and [b]3[/b] new mini-bosses
+  [*] [b]10[/b] new Town NPCs
+[/list]
+
+[img]https://i.imgur.com/2v4pxvO.png[/img]
+The [b]Thrower[/b] class expands on the now-removed damage type from vanilla Terraria, transforming it into a full-fledged class based around high damage and high mobility.
+
+After setting a Technique with a Technique Scroll and building up enough Technique Points, activate your Technique for a special offensive, defense, or mobility-based ability! Stay on your feet, and don't exhaust yourself!
+
+[img]https://i.imgur.com/Io2oimS.png[/img]
+The [b]Healer[/b], a special multiplayer-focused class, supports allies with gear that can heal and buff, whilst still being able to dish out damage when in a pickle.
+
+[img]https://i.imgur.com/WNmwKyv.png[/img]
+The [b]Bard[/b] delivers a show with various instruments as weapons that both deal powerful burst damage, as well as granting various buffs to nearby allies.
+
+[img]https://i.imgur.com/22g1a7q.png[/img]
+[list]
+  [*] Quickly access info related to the Thorium Mod on the [img]https://i.imgur.com/6aABPKy.png[/img] [b][url=https://thoriummod.wiki.gg/wiki/Thorium_Mod_Wiki]Official Thorium Mod Wiki[/url][/b]!
+  [*] Leave feedback, report issues, ask questions, and chat with other players on our [img]https://i.imgur.com/GB1M4Hv.png[/img] [b][url=https://discord.gg/csumDgv]Discord server[/url][/b]!
+  [*] Check out spoilers over on our official [img]https://i.imgur.com/lXbEiMd.png[/img] [b][url=https://bsky.app/profile/thoriummod.bsky.social]Bluesky account[/url][/b]!
+[/list]

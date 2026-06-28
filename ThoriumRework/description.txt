@@ -1,0 +1,32 @@
+This mod now has a wiki, but it is incomplete, feel free to help: https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Thorium_Bosses_Reworked
+
+Alternate download (or if you wanna support me, just download it and delete the file after, you don't have to pay at all) https://www.curseforge.com/terraria/mods/thorium-bosses-rework
+
+NOT OFFICIAL
+Also, PHOTOSENSITIVITY WARNING! Disable flashy effects in the mod config!
+
+Reworks all of Thorium's boss fights, all can be toggled on or off respectively
+Also adds some minor Calamity and Fargo's Souls difficulty integration for the reworked bosses such as defense damage, boss rush integration, eternity mode debuffs and some AI and stats adjustments.
+
+This mod also reworks weapons that are on-tier or related to reworked bosses. (For instance: lodestone, valadium, illumite, unfathomable flesh, and dragon scale weapons)
+This is toggleable too in case you don't want it.
+
+This gives all bosses master mode drops like in Mech Bosses Rework and Jungle Bosses Rework. Master drops are also toggleable and can be moved down to expert via config.
+
+Multiplayer is fully supported!
+
+Other features:
+-Has features specifically made for Bereft Souls. If you want to enable them in you own modpack, enable "Eternity Mode Only" in the config and play with Fargo's Souls. Said features are eternity mode drops for Thorium's bosses, such as the Zephyr Wings. If you aren't playing with Fargo or don't have this setting disabled, these drops become ordinary vanity items.
+
+IMPORTANT NOTES:
+-This mod converts Stellar Tune and Magical Harp into bard weapons. (Can be toggled in the config)
+-If you want Calamity's magic instruments to become bard, check out my other mod "Unofficial Calamity Bard and Healer"
+-If you keep randomly dying to Dream Eater/Dying Reality, read the description of the passive debuff (called "Terminal Lucidity") it inflicts. This is also noted in the Doom Sayer's coin.
+-If you are playing with Calamity, the Primordials are moved to post-DoG in progression and their drops now require Ascendant Spirit Essence to craft with the exception of Mjolnir as it is an expert mode exclusive. Some of the weaker weapons and armor sets are buffed to compensate with this shift in progression, but those that are already strong (like Reality Slasher) don't receive any buffs whatsoever. In addition, Auric bars now require one of each primordial essences to be crafted. (Can be toggled in the config)
+
+Known bugs: (mostly visual)
+-Viscount's scream animation is sometimes not synced with the actual attack.
+-Coznix's laser has slight visual desyncs in multiplayer.
+-Dream Eater's short spawning animation (screen cracks) sometimes doesn't trigger properly and just starts the fight immediately.
+-Borean Strider will sometimes lose a few legs in multiplayer, but they will eventually respawn and re-sync with the boss. (The fight is works fine still).
+-Borean Strider is unaffected by the speed multiplier config. (Intended for now due to how many things break when you increase its speed, especially the animation of its legs.)

@@ -1,0 +1,50 @@
+using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
+using ReLogic.Content;
+using Terraria;
+using Terraria.ID;
+using Terraria.ModLoader;
+using ThoriumMod.Items.ThrownItems;
+using ThoriumMod.Utilities;
+
+namespace ThoriumMod.Items.Misc;
+
+public class WhiteDwarfPickaxe : ModItem
+{
+	public override void SetDefaults()
+	{
+		//IL_00af: Unknown result type (might be due to invalid IL or missing references)
+		((Entity)((ModItem)this).Item).width = 20;
+		((Entity)((ModItem)this).Item).height = 20;
+		((ModItem)this).Item.useTime = 6;
+		((ModItem)this).Item.useAnimation = 12;
+		((ModItem)this).Item.damage = 80;
+		((ModItem)this).Item.DamageType = DamageClass.Melee;
+		((ModItem)this).Item.pick = 225;
+		((ModItem)this).Item.useStyle = 1;
+		((ModItem)this).Item.knockBack = 5.5f;
+		((ModItem)this).Item.tileBoost = 4;
+		((ModItem)this).Item.value = Item.sellPrice(0, 5, 0, 0);
+		((ModItem)this).Item.rare = 10;
+		((ModItem)this).Item.UseSound = SoundID.Item1;
+		((ModItem)this).Item.autoReuse = true;
+		((ModItem)this).Item.useTurn = true;
+		((ModItem)this).Item.attackSpeedOnlyAffectsWeaponAnimation = true;
+	}
+
+	public override void AddRecipes()
+	{
+		Recipe obj = ((ModItem)this).CreateRecipe(1);
+		obj.AddIngredient(ModContent.ItemType<WhiteDwarfFragment>(), 12);
+		obj.AddIngredient(3467, 10);
+		obj.AddTile(412);
+		obj.Register();
+	}
+
+	public override void PostDrawInWorld(SpriteBatch spriteBatch, Color lightColor, Color alphaColor, float rotation, float scale, int whoAmI)
+	{
+		//IL_0022: Unknown result type (might be due to invalid IL or missing references)
+		//IL_002c: Unknown result type (might be due to invalid IL or missing references)
+		((ModItem)this).Item.BasicInWorldDraw(spriteBatch, ((ModType)this).Mod.Assets.Request<Texture2D>("Glow/WhiteDwarfPickaxe_Glow", (AssetRequestMode)2).Value, Color.White * 0.8f, rotation, scale);
+	}
+}

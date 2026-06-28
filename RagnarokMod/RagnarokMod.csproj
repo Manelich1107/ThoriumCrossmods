@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>RagnarokMod</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="ThoriumMod" />
+    <Reference Include="FNA" />
+    <Reference Include="tModLoader" />
+    <Reference Include="ReLogic" />
+    <Reference Include="CalamityMod" />
+    <Reference Include="TerrariaHooks" />
+    <Reference Include="Mono.Cecil.Mdb" />
+    <Reference Include="MonoMod.RuntimeDetour" />
+    <Reference Include="MonoMod.Utils" />
+    <Reference Include="Mono.Cecil" />
+    <Reference Include="log4net" />
+  </ItemGroup>
+</Project>

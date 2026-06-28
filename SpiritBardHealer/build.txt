@@ -1,0 +1,5 @@
+displayName = Unofficial Spirit Bard, Thrower & Healer
+author = n0t_UN_Owen
+version = 0.4.5
+modReferences = ThoriumMod, SpiritMod
+sortAfter = ThoriumMod, SpiritMod

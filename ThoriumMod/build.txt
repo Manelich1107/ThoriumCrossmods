@@ -1,0 +1,6 @@
+displayName = Thorium Mod
+author = DivermanSam & the Goons
+version = 1.7.2.6
+homepage = http://forums.terraria.org/index.php?threads/the-thorium-mod.40788/
+hideResources = true
+playableOnPreview = false

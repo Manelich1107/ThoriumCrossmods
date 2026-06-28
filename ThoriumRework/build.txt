@@ -1,0 +1,6 @@
+displayName = Thorium Helheim
+author = n0t_UN_owen
+version = 1.5.10
+modReferences = ThoriumMod
+weakReferences = CalamityMod, FargowiltasSouls
+sortAfter = ThoriumMod, CalamityMod, FargowiltasSouls, FargowiltasCrossmod

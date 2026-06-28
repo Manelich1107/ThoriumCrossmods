@@ -1,0 +1,24 @@
+This mod adds some cross mod content for Thorium and Secret of the Shadows
+
+To start, this mod registers some of SOTS' debuffs in the list of status effects for the healer class cure spells
+Furthermore, this mod changes some accessories from SOTS to work with Thorium' classes (e.g. Harvester Scythe being a healer accessory now)
+
+Additionally, void now interacts with the bard class' resource-boosting empowerments
+
+Features (so far):
+-Void bard, thrower and healer sub classes
+-A drop for most bosses (Advisor and Glow Moth still do not have drops as of now)
+-A whole lot of accessories that allow void to interact with Thorium's classes
+
+This mod also merges SOTS' boots progression with Thorium, making Subspace Boosters needed as supposed to Terraspark for Terrarium Particle Sprinters and as well as giving it the effects of Subspace Boosters
+
+This mod also nerfs Foggy Clairvoyance by making it so it does not remove any of Thorium's armor set, accessory or self-revival effect cooldowns due to this being insanely overpowered
+
+Plans:
+-Void weapons made from primoridal essences, one for each class, effectively giving void post-moonlord gear
+-Cover more parts of SOTS' progression
+
+Other:
+-When Calamity/Ragnarok mod is installed, the boot progression is patched to insert Flashspark and Subspace Boosters in between them, as Terrarium Particle Sprinters are required to make Celestial Tracers. This also makes Angel Treads required for Flashspark boots as supposed to Terraspark. Additionally, Celestial, Elysian and Seraph Tracers inherit the effects of Subspace Boosters, giving the player the super dash.
+
+If you are interested, I made one of these for Calamity, Redemption, Spooky and Spirit mods

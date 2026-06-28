@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>SOTSBardHealer</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="tModLoader" />
+    <Reference Include="SOTS" />
+    <Reference Include="FNA" />
+    <Reference Include="ThoriumMod" />
+    <Reference Include="TerrariaHooks" />
+    <Reference Include="ReLogic" />
+    <Reference Include="FargowiltasSouls" />
+    <Reference Include="ThoriumRework" />
+  </ItemGroup>
+</Project>

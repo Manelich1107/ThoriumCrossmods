@@ -1,0 +1,62 @@
+using CalamityMod;
+using CalamityMod.ExtraJumps;
+using CalamityMod.Items;
+using CalamityMod.Items.Armor.Statigel;
+using CalamityMod.Items.Materials;
+using Terraria;
+using Terraria.DataStructures;
+using Terraria.ModLoader;
+using ThoriumMod;
+using ThoriumMod.Items;
+using ThoriumMod.Utilities;
+
+namespace RagnarokMod.Items.BardItems.Armor;
+
+[AutoloadEquip(/*Could not decode attribute arguments.*/)]
+public class StatigelHeadBard : BardItem
+{
+	public override void SetBardDefaults()
+	{
+		((Entity)((ModItem)this).Item).width = 18;
+		((Entity)((ModItem)this).Item).height = 18;
+		((ModItem)this).Item.value = CalamityGlobalItem.RarityLightRedBuyPrice;
+		((ModItem)this).Item.rare = 4;
+		((ModItem)this).Item.defense = 5;
+	}
+
+	public override void UpdateArmorSet(Player player)
+	{
+		player.setBonus = ILocalizedModTypeExtensions.GetLocalizedValue((ILocalizedModType)(object)this, "SetBonus");
+		CalamityUtils.Calamity(player).statigelSet = true;
+		((ExtraJumpState)(ref player.GetJumpState<StatigelJump>())).Enable();
+		Player.jumpHeight += 5;
+		player.jumpSpeedBoost += 0.6f;
+		ThoriumPlayer thoriumPlayer = PlayerHelper.GetThoriumPlayer(player);
+		thoriumPlayer.inspirationRegenBonus += 0.05f;
+		thoriumPlayer.bardBuffDuration += 120;
+		thoriumPlayer.bardResourceDropBoost += 0.1f;
+	}
+
+	public override bool IsArmorSet(Item head, Item body, Item legs)
+	{
+		return body.type == ModContent.ItemType<StatigelArmor>() && legs.type == ModContent.ItemType<StatigelGreaves>();
+	}
+
+	public override void UpdateEquip(Player player)
+	{
+		//IL_0014: Unknown result type (might be due to invalid IL or missing references)
+		//IL_001e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0023: Unknown result type (might be due to invalid IL or missing references)
+		ThoriumPlayer thoriumPlayer = PlayerHelper.GetThoriumPlayer(player);
+		ref StatModifier damage = ref player.GetDamage((DamageClass)(object)ThoriumDamageBase<BardDamage>.Instance);
+		damage += 0.1f;
+		player.GetCritChance((DamageClass)(object)ThoriumDamageBase<BardDamage>.Instance) += 7f;
+	}
+
+	public override void AddRecipes()
+	{
+		((ModItem)this).CreateRecipe(1).AddIngredient<PurifiedGel>(5).AddIngredient<BlightedGel>(5)
+			.AddTile(220)
+			.Register();
+	}
+}
